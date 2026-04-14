@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "name": "Top Level Agency",
+    "tagline": "Business Height Without Limits",
+    "description": "We build AI agents, custom software, and automation systems that turn operations into measurable results.",
+    "location": "Ocala, Florida · USA"
+  },
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "process": "Process",
+    "about": "About",
+    "contact": "Contact",
+    "scheduleCall": "Schedule a call"
+  },
+  "home": {
+    "heroBadge": "Artificial Intelligence Agency",
+    "heroTitleLine1": "We automate your business",
+    "heroTitleWith": "with",
+    "typewriter": [
+      "Artificial Intelligence",
+      "Voice Agents",
+      "Automation",
+      "Custom Software"
+    ],
+    "heroSub": "We build AI agents, custom software, and automation systems that turn operations into measurable results.",
+    "heroCtaPrimary": "Get a free diagnostic →",
+    "heroCtaSecondary": "View projects",
+    "heroScroll": "Scroll",
+    "servicesTag": "Our services",
+    "servicesTitlePre": "What do we",
+    "servicesTitleHighlight": "build",
+    "servicesTitlePost": "for you?",
+    "servicesSubtitle": "From AI voice agents to full SaaS platforms. Real solutions to real problems.",
+    "servicesLearnMore": "Learn more →",
+    "processTag": "How we work",
+    "processTitlePre": "From idea to",
+    "processTitleHighlight": "result",
+    "processTitlePost": "in weeks",
+    "processSubtitle": "Our process is designed to move fast, without sacrificing quality or long-term vision.",
+    "processFull": "See the full process →",
+    "projectsTag": "Case studies",
+    "projectsTitlePre": "Real",
+    "projectsTitleHighlight": "projects",
+    "projectsTitlePost": ", real results",
+    "projectsSubtitle": "We don't sell promises. We show what we've built.",
+    "whyTag": "Why choose us",
+    "whyTitlePre": "We're not a",
+    "whyTitleHighlight": "generic",
+    "whyTitlePost": "agency",
+    "whySubtitle": "We're builders. Every project is a chance to create something that actually changes your business.",
+    "ctaTag": "Let's start",
+    "ctaTitlePre": "Ready to take your business\nto the",
+    "ctaTitleHighlight": "Top Level",
+    "ctaTitlePost": "?",
+    "ctaSubtitle": "Schedule a free 30-minute diagnostic. We analyze your business and tell you exactly what can be automated with AI and how much time/money you can save.",
+    "ctaPrimary": "Schedule free diagnostic →",
+    "ctaSecondary": "Send a message"
+  },
+  "services": {
+    "tag": "Services",
+    "heroTitlePre": "What we",
+    "heroTitleHighlight": "build",
+    "heroTitlePost": "for you",
+    "heroSubtitle": "Four service lines. One single promise: measurable results in weeks, not months.",
+    "sectionLabel": "Service",
+    "deliverablesHeading": "What's included",
+    "useCasesHeading": "Use cases",
+    "cardWant": "I want this →",
+    "cardSchedule": "Schedule diagnostic",
+    "ctaTag": "Not sure which one?",
+    "ctaTitlePre": "Let's start with a",
+    "ctaTitleHighlight": "diagnostic",
+    "ctaTitlePost": "",
+    "ctaSubtitle": "In 30 minutes we identify which service line solves your problem. If none applies, we'll tell you honestly.",
+    "ctaButton": "Schedule free diagnostic →",
+    "items": {
+      "ai-agents": {
+        "title": "AI Agents",
+        "short": "Voice and text assistants that automate customer service, lead qualification, and internal processes. 24/7, no breaks.",
+        "long": "We design and implement conversational AI agents — voice and chat — that serve your customers, qualify leads, schedule meetings, and execute real tasks in your business. Built on VAPI, OpenAI, and Anthropic Claude, integrated with your existing CRM and telephony.",
+        "deliverables": [
+          "Voice agent with its own phone number (Twilio)",
+          "Knowledge base trained on your information",
+          "Automatic lead qualification (BANT/MEDDIC)",
+          "CRM integration (GHL, HubSpot, Salesforce)",
+          "Call dashboard and metrics",
+          "Bilingual EN/ES support"
+        ],
+        "useCases": [
+          "24/7 virtual receptionist",
+          "Inbound lead qualification",
+          "Appointment reminders and confirmations",
+          "Automated post-service surveys"
+        ]
+      },
+      "automation": {
+        "title": "Process Automation",
+        "short": "Intelligent workflows with n8n, Make, and APIs. We eliminate repetitive manual tasks so your team can focus on what matters.",
+        "long": "We map your manual processes and convert them into automated flows that run themselves. From data syncing between tools to complex workflows with conditional logic, branching, and AI calls.",
+        "deliverables": [
+          "Audit of manual processes (top 10)",
+          "Workflows in self-hosted or cloud n8n",
+          "Integrations with your tools (Slack, Sheets, CRM, etc.)",
+          "Error handling and retries",
+          "Visual documentation of each flow",
+          "Monitoring and alerts"
+        ],
+        "useCases": [
+          "Sync leads between forms and CRM",
+          "Automatic proposal generation",
+          "Daily/weekly email reports",
+          "Automated client onboarding"
+        ]
+      },
+      "custom-software": {
+        "title": "Custom Software",
+        "short": "CRMs, SaaS platforms, and internal systems built with your business in mind. Modern stack, fast delivery.",
+        "long": "When off-the-shelf tools aren't enough, we build custom software. SaaS platforms, internal dashboards, client portals, management tools — with a modern stack (Next.js + TypeScript + Postgres) and agile delivery.",
+        "deliverables": [
+          "UX/UI design aligned with your brand",
+          "Backend with auth, database, and API",
+          "Admin dashboard",
+          "External service integrations (Stripe, etc.)",
+          "Production deploy (Vercel/Cloudflare)",
+          "Post-launch support"
+        ],
+        "useCases": [
+          "Multi-tenant SaaS platform",
+          "Client portal",
+          "Internal operations dashboard",
+          "Marketplace or booking system"
+        ]
+      },
+      "ai-consulting": {
+        "title": "AI Consulting",
+        "short": "We help you identify where AI can transform your business. Diagnostic, roadmap, and hands-on implementation support.",
+        "long": "You don't always need to build from scratch. Sometimes you need clarity. We run a deep diagnostic of your operation, identify where AI has the highest ROI, and deliver a prioritized roadmap with real estimates.",
+        "deliverables": [
+          "Operational diagnostic (30 strategic questions)",
+          "Opportunity map by area",
+          "Prioritized roadmap (impact vs. effort)",
+          "ROI estimate per initiative",
+          "Stack and tool recommendations",
+          "Monthly follow-up sessions"
+        ],
+        "useCases": [
+          "Company that wants to \"do something with AI\" but doesn't know where to start",
+          "Team evaluating build vs. buy",
+          "Architecture validation before investing",
+          "Audit of ongoing AI initiatives"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "tag": "Case studies",
+    "heroTitlePre": "Built.",
+    "heroTitleHighlight": "Launched.",
+    "heroTitlePost": "In production.",
+    "heroSubtitle": "We don't sell demos. Each of these projects serves real customers today.",
+    "ctaTag": "Ready to be next?",
+    "ctaTitlePre": "The next case study can be",
+    "ctaTitleHighlight": "yours",
+    "ctaTitlePost": "",
+    "ctaSubtitle": "Tell us what process you want to transform. In 30 minutes we'll tell you if we can help and how.",
+    "ctaButton": "Schedule free diagnostic →",
+    "items": {
+      "blitzsend": {
+        "name": "BlitzSend",
+        "tagline": "Cold email SaaS at scale",
+        "description": "Cold email SaaS platform with premium domain infrastructure, automated warm-up, and outreach campaigns at scale for agencies and sales teams.",
+        "long": "BlitzSend solves the deliverability problem in cold outreach. Management of multiple warm-up domains, smart mailbox rotation, dynamic templates, and real-time reporting. Built for agencies sending thousands of emails per day without hitting spam.",
+        "tags": ["SaaS", "Cold Email", "Outreach"],
+        "kpis": [
+          { "num": "11", "label": "Active domains" },
+          { "num": "∞", "label": "Unlimited scale" }
+        ]
+      },
+      "propmanager-ai": {
+        "name": "PropManager AI",
+        "tagline": "Bilingual property management",
+        "description": "Bilingual property management platform with AI voice agent (Ángela), DocuSign contract automation, and Stripe payments for the Florida market.",
+        "long": "PropManager AI digitizes the complete operation of a property manager: from lead intake (via Ángela, a bilingual AI voice agent), through contract signing in DocuSign, to automated monthly billing with Stripe. Built for the Hispanic market in Florida.",
+        "tags": ["SaaS", "AI Agent", "Bilingual"],
+        "kpis": [
+          { "num": "24/7", "label": "AI availability" },
+          { "num": "EN/ES", "label": "Bilingual" }
+        ]
+      },
+      "silvia-spa": {
+        "name": "Silvia — Voice Agent",
+        "tagline": "AI receptionist for spa",
+        "description": "AI voice assistant for Picorino Spa in Ocala. Handles bookings, answers FAQs, and qualifies customers automatically, 24 hours a day.",
+        "long": "Silvia is the virtual receptionist at Picorino Spa. She answers every call in under 1 second, responds to questions about services and pricing, schedules appointments directly on the business calendar, and logs every interaction in the CRM. Speaks Spanish and English with a natural voice.",
+        "tags": ["Voice Agent", "VAPI", "Spa & Wellness"],
+        "kpis": [
+          { "num": "100%", "label": "Calls answered" },
+          { "num": "0s", "label": "Wait time" }
+        ]
+      }
+    }
+  },
+  "process": {
+    "tag": "How we work",
+    "heroTitlePre": "From idea to",
+    "heroTitleHighlight": "result",
+    "heroTitlePost": "in 4 phases",
+    "heroSubtitle": "A process designed to move fast without sacrificing quality. You approve at every stage.",
+    "deliverablesHeading": "Deliverables from this phase",
+    "ctaTag": "Let's start with phase 01",
+    "ctaTitlePre": "The first step is a free",
+    "ctaTitleHighlight": "diagnostic",
+    "ctaTitlePost": "",
+    "ctaSubtitle": "No commitment. No aggressive sales pitch. An honest session to see if we can help you.",
+    "ctaButton": "Schedule phase 01 →",
+    "steps": {
+      "01": {
+        "title": "Diagnostic",
+        "short": "We analyze your business with 30 strategic questions to identify pain points and the automation opportunities with the highest ROI.",
+        "long": "In a 60–90 minute session, we map your current operation: which processes consume the most time, where there's friction with customers, which decisions are bottlenecks. We leave with a prioritized list of opportunities.",
+        "deliverables": [
+          "90-min strategic session",
+          "Map of current processes",
+          "Top 5 prioritized opportunities",
+          "Initial impact estimate"
+        ]
+      },
+      "02": {
+        "title": "Design",
+        "short": "We create the solution architecture: which tools, which flows, which metrics. We deliver a clear proposal before writing a single line of code.",
+        "long": "We convert opportunities into an executable plan. We define the technical stack, data flows, architecture, required integrations, and success KPIs. You approve the plan before we touch code.",
+        "deliverables": [
+          "Architecture document",
+          "Wireframes / mockups (if applicable)",
+          "KPIs and success metrics",
+          "Delivery timeline",
+          "Fixed quote (not hourly)"
+        ]
+      },
+      "03": {
+        "title": "Development",
+        "short": "We build fast and with quality. Short sprints, weekly demos, and constant communication. You always know where your project stands.",
+        "long": "We work in 1-week sprints with a demo at the end of each one. Direct access to the team via Slack or WhatsApp. Shared repository, daily commits, no surprises. If something changes, we discuss it before implementing it.",
+        "deliverables": [
+          "Weekly sprints with demo",
+          "Direct access to the team",
+          "Shared Git repository",
+          "Staging environment",
+          "Technical documentation"
+        ]
+      },
+      "04": {
+        "title": "Deploy & Scale",
+        "short": "We launch, measure, and optimize. We don't just deliver and disappear — we're your long-term technology partner.",
+        "long": "After launch, we monitor key metrics, gather user feedback, and propose optimizations. We offer monthly maintenance plans with real SLAs so your solution keeps growing with you.",
+        "deliverables": [
+          "Production deploy",
+          "Error and metrics monitoring",
+          "Monthly maintenance plan",
+          "Data-driven iterations",
+          "Support and SLA"
+        ]
+      }
+    }
+  },
+  "about": {
+    "tag": "About",
+    "heroTitlePre": "We're a software",
+    "heroTitleHighlight": "factory",
+    "heroTitlePost": "with AI",
+    "heroSubtitle": "Not a generic agency. Not a design studio. An operation focused on building things that work.",
+    "missionTag": "Our mission",
+    "missionTitlePre": "Taking your business to the",
+    "missionTitleHighlight": "Top Level",
+    "missionTitlePost": "with no height limits",
+    "missionP1": "Top Level Agency was born from a simple observation: most businesses know they need to automate and integrate AI, but don't know where to start — or when they start, they end up with half-implemented tools and consultants charging by the hour.",
+    "missionP2": "We operate differently. We identify the problem, propose a closed solution with a fixed price, build it in weeks, and deploy it. If it delivers value, we continue. If it doesn't, there are no eternal contracts binding you.",
+    "valuesTag": "Why choose us",
+    "valuesTitlePre": "What makes us",
+    "valuesTitleHighlight": "different",
+    "valuesTitlePost": "",
+    "stackTag": "Stack",
+    "stackTitlePre": "The tools we use",
+    "stackTitleHighlight": "every day",
+    "stackTitlePost": "",
+    "stackSubtitle": "Battle-tested in production. In our own SaaS products before yours.",
+    "ctaTag": "Let's talk",
+    "ctaTitlePre": "Does this sound like the kind of team you",
+    "ctaTitleHighlight": "want to work with",
+    "ctaTitlePost": "?",
+    "ctaSubtitle": "Schedule a 30-minute diagnostic. No empty promises. No aggressive sales pitch.",
+    "ctaButton": "Schedule a call →"
+  },
+  "contact": {
+    "tag": "Contact",
+    "heroTitlePre": "Let's start",
+    "heroTitleHighlight": "building",
+    "heroTitlePost": "",
+    "heroSubtitle": "Book a slot directly on the calendar or send us a message. We reply in under 24 business hours.",
+    "formTitle": "Send us a message",
+    "formSub": "Tell us what you want to automate and we'll reply with a first free analysis.",
+    "agendaTitle": "Book directly",
+    "agendaSub": "30-minute diagnostic. Free. No commitment.",
+    "directTitle": "Or reach us directly",
+    "locationLabel": "Ocala, Florida · USA",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "phone": "WhatsApp / Phone",
+      "phoneOptional": "(optional)",
+      "phonePlaceholder": "+1 352 414 0714",
+      "company": "Company",
+      "companyPlaceholder": "Your company name",
+      "service": "Service of interest",
+      "servicePlaceholderSelect": "Select...",
+      "message": "What's your biggest operational challenge?",
+      "messagePlaceholder": "Tell us about the process or problem you want to automate...",
+      "submit": "Send message →",
+      "submitting": "Sending…",
+      "successMessage": "✓ Message sent — We'll be in touch soon"
+    },
+    "errors": {
+      "nameShort": "Name too short",
+      "emailInvalid": "Invalid email",
+      "phoneInvalid": "Invalid phone",
+      "messageShort": "Tell us a bit more (minimum 10 characters)",
+      "generic": "Failed to send"
+    },
+    "serviceOptions": {
+      "ai-agents": "AI Agent",
+      "automation": "Process Automation",
+      "custom-software": "Custom Software",
+      "ai-consulting": "AI Consulting"
+    }
+  },
+  "whyUs": {
+    "items": {
+      "fast": {
+        "title": "We deliver in weeks, not months",
+        "description": "Our agile working model allows us to launch functional MVPs in 2–4 weeks. No slow processes or bureaucracy."
+      },
+      "stack": {
+        "title": "Production-tested stack",
+        "description": "n8n, VAPI, Stripe, Supabase, Next.js, OpenAI. Tools we use ourselves on our own SaaS products."
+      },
+      "bilingual": {
+        "title": "Bilingual AI — EN / ES",
+        "description": "We build solutions for the Hispanic market in the US and Latin America. Support and implementation in both languages."
+      },
+      "factory": {
+        "title": "SaaS Factory Model",
+        "description": "We don't invent. We identify pain → build the solution → ship. A repeatable model that guarantees real ROI."
+      },
+      "measurable": {
+        "title": "Measurable results",
+        "description": "Every project has KPIs defined from day one. If we can't measure the impact, we don't build it."
+      },
+      "flexible": {
+        "title": "No eternal contracts",
+        "description": "We work under flexible agreements. If we're not delivering value, you're not obligated to continue. Trust is earned through results."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Business Height Without Limits",
+    "copyright": "© 2026 Top Level Agency LLC — Ocala, Florida. All rights reserved."
+  },
+  "legal": {
+    "tag": "Legal",
+    "lastUpdated": "Last updated: April 14, 2026",
+    "privacyTitle": "Privacy",
+    "privacyTitleHighlight": "Policy",
+    "termsTitle": "Terms and",
+    "termsTitleHighlight": "Conditions",
+    "privacyLink": "Privacy Policy",
+    "termsLink": "Terms & Conditions"
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "EN",
+    "es": "ES"
+  }
+}
