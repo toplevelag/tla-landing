@@ -48,13 +48,19 @@ export function Footer() {
       <div className="footer-bottom">
         <p className="footer-copy">{tFooter('copyright')}</p>
         <ul className="footer-legal">
-          {LEGAL_LINKS.map((link) => (
-            <li key={link.href}>
-              <Link href={link.href}>
-                {link.key === 'privacy' ? tLegal('privacyLink') : tLegal('termsLink')}
-              </Link>
-            </li>
-          ))}
+          {LEGAL_LINKS.map((link) => {
+            const label =
+              link.key === 'privacy'
+                ? tLegal('privacyLink')
+                : link.key === 'terms'
+                  ? tLegal('termsLink')
+                  : tLegal('optInLink')
+            return (
+              <li key={link.href}>
+                <Link href={link.href}>{label}</Link>
+              </li>
+            )
+          })}
         </ul>
       </div>
     </footer>

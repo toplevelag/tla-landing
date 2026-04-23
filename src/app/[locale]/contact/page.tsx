@@ -3,12 +3,16 @@
 import Cal, { getCalApi } from '@calcom/embed-react'
 import { useLocale, useTranslations } from 'next-intl'
 import { useEffect, useState } from 'react'
+import { Link } from '@/i18n/navigation'
 import { Footer } from '@/shared/components/footer'
 import { Navbar } from '@/shared/components/navbar'
 import { PageHero } from '@/shared/components/page-hero'
 import { RevealOnScroll } from '@/shared/components/reveal-on-scroll'
 import { SERVICE_OPTIONS, SITE } from '@/shared/constants/site'
-import { contactSchema } from '@/shared/lib/contact-schema'
+import {
+  CONSENT_TEXT_VERSION,
+  contactSchema,
+} from '@/shared/lib/contact-schema'
 
 type FormState = 'idle' | 'submitting' | 'success' | 'error'
 
@@ -20,6 +24,8 @@ export default function ContactPage() {
   const tOptions = useTranslations('contact.serviceOptions')
   const [state, setState] = useState<FormState>('idle')
   const [error, setError] = useState<string | null>(null)
+  const [phone, setPhone] = useState('')
+  const [smsConsent, setSmsConsent] = useState(false)
 
   useEffect(() => {
     ;(async function () {
@@ -43,6 +49,25 @@ export default function ContactPage() {
     })()
   }, [])
 
+  // Reconstruye el texto EXACTO del consentimiento (lo que el usuario ve y
+  // acepta) para almacenarlo con el lead como evidencia de auditoría TCR.
+  const buildConsentText = () =>
+    [
+      tForm('smsConsentPrefix'),
+      tForm('smsConsentBusiness'),
+      tForm('smsConsentBody'),
+      tForm('smsConsentStop'),
+      tForm('smsConsentToUnsubscribe'),
+      tForm('smsConsentHelp'),
+      tForm('smsConsentForHelp'),
+      tForm('smsConsentAgreeTo'),
+      tForm('smsConsentPrivacyLink'),
+      tForm('smsConsentAnd'),
+      tForm('smsConsentTermsLink'),
+    ].join(' ') + `  [v${CONSENT_TEXT_VERSION}, locale=${locale}]`
+
+  const phoneRequired = phone.trim().length > 0
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setError(null)
@@ -58,15 +83,18 @@ export default function ContactPage() {
       service: String(formData.get('service') || ''),
       message: String(formData.get('message') || ''),
       locale,
+      smsConsent,
+      consentText: smsConsent ? buildConsentText() : undefined,
     }
 
-    // Client-side validation: use Zod for structure, translate errors locally
     const parsed = contactSchema.safeParse(payload)
     if (!parsed.success) {
       const firstIssue = parsed.error.issues[0]
       const path = firstIssue?.path[0]
       let message = tErrors('generic')
-      if (path === 'name') message = tErrors('nameShort')
+      if (firstIssue?.message === 'consentRequired') {
+        message = tErrors('consentRequired')
+      } else if (path === 'name') message = tErrors('nameShort')
       else if (path === 'email') message = tErrors('emailInvalid')
       else if (path === 'phone') message = tErrors('phoneInvalid')
       else if (path === 'message') message = tErrors('messageShort')
@@ -86,6 +114,8 @@ export default function ContactPage() {
       }
       setState('success')
       form.reset()
+      setPhone('')
+      setSmsConsent(false)
       setTimeout(() => setState('idle'), 6000)
     } catch (err) {
       setError(err instanceof Error ? err.message : tErrors('generic'))
@@ -146,6 +176,8 @@ export default function ContactPage() {
                   type="tel"
                   placeholder={tForm('phonePlaceholder')}
                   autoComplete="tel"
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
                 />
               </div>
               <div className="form-group">
@@ -176,6 +208,35 @@ export default function ContactPage() {
                   placeholder={tForm('messagePlaceholder')}
                   required
                 ></textarea>
+              </div>
+
+              <div className="form-consent full">
+                <label className="consent-label" htmlFor="smsConsent">
+                  <input
+                    id="smsConsent"
+                    name="smsConsent"
+                    type="checkbox"
+                    checked={smsConsent}
+                    onChange={(e) => setSmsConsent(e.target.checked)}
+                    required={phoneRequired}
+                    aria-required={phoneRequired}
+                    aria-describedby="smsConsentText"
+                  />
+                  <span id="smsConsentText" className="consent-text">
+                    {tForm('smsConsentPrefix')}{' '}
+                    <strong>{tForm('smsConsentBusiness')}</strong>{' '}
+                    {tForm('smsConsentBody')}{' '}
+                    <strong>{tForm('smsConsentStop')}</strong>{' '}
+                    {tForm('smsConsentToUnsubscribe')}{' '}
+                    <strong>{tForm('smsConsentHelp')}</strong>{' '}
+                    {tForm('smsConsentForHelp')}{' '}
+                    {tForm('smsConsentAgreeTo')}{' '}
+                    <Link href="/privacy">{tForm('smsConsentPrivacyLink')}</Link>{' '}
+                    {tForm('smsConsentAnd')}{' '}
+                    <Link href="/terms">{tForm('smsConsentTermsLink')}</Link>
+                    {tForm('smsConsentSuffix')}
+                  </span>
+                </label>
               </div>
 
               {state === 'error' && error && (

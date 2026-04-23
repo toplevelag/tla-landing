@@ -771,6 +771,92 @@ footer {
 }
 .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
 
+/* ── SMS / WhatsApp consent checkbox (TCR compliance) ── */
+.form-consent {
+  grid-column: 1/-1;
+  padding: 16px 18px;
+  background: rgba(123,53,217,0.05);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 4px;
+}
+.consent-label {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--white70);
+}
+.consent-label input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  appearance: none;
+  background: rgba(255,255,255,0.06);
+  border: 1.5px solid var(--white40);
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.15s, border-color 0.15s;
+}
+.consent-label input[type="checkbox"]:hover { border-color: var(--purple-neon); }
+.consent-label input[type="checkbox"]:checked {
+  background: var(--purple);
+  border-color: var(--purple);
+}
+.consent-label input[type="checkbox"]:checked::after {
+  content: '✓';
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -54%);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+}
+.consent-label input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--purple-light);
+  outline-offset: 2px;
+}
+.consent-text strong { color: var(--white); font-weight: 600; }
+.consent-text a {
+  color: var(--purple-neon);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: rgba(155,94,255,0.4);
+  transition: text-decoration-color 0.2s;
+}
+.consent-text a:hover { text-decoration-color: var(--purple-neon); }
+
+/* ── Opt-In page samples ── */
+.opt-in-sample {
+  background: rgba(123,53,217,0.05);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin: 14px 0 26px;
+}
+.opt-in-sample-label {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--purple-neon);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.opt-in-sample blockquote {
+  margin: 0;
+  padding: 0;
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  line-height: 1.7;
+  font-style: italic;
+}
+.opt-in-sample blockquote::before { content: '"'; opacity: 0.4; }
+.opt-in-sample blockquote::after { content: '"'; opacity: 0.4; }
+
 /* ── INNER PAGES MOBILE ── */
 @media (max-width: 900px) {
   .service-detail-card,

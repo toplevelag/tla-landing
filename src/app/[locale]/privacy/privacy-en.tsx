@@ -194,7 +194,41 @@ export function PrivacyEn() {
         we can delete it.
       </p>
 
-      <h2>11. Changes to this policy</h2>
+      <h2>11. SMS &amp; WhatsApp communications</h2>
+      <p>
+        If you provide your phone number and check the SMS/WhatsApp consent
+        box on our <Link href="/contact">contact form</Link>, Top Level
+        Agency LLC may send you text messages and/or WhatsApp messages from a
+        registered business number (via <strong>Twilio</strong>), limited to:
+      </p>
+      <ul>
+        <li>Follow-ups after an AI Voice Agent demonstration</li>
+        <li>Confirmations and reminders for demo and discovery calls</li>
+        <li>Links to scheduled sessions or product walkthroughs</li>
+        <li>Direct replies to questions you submitted via the contact form</li>
+      </ul>
+      <p>
+        <strong>Frequency:</strong> up to 10 messages per month per user.
+        <strong> Message and data rates may apply</strong> depending on your
+        wireless carrier. Top Level Agency does not charge you for receiving
+        messages.
+      </p>
+      <p>
+        <strong>How to opt out:</strong> reply <strong>STOP</strong>,
+        STOPALL, END, QUIT, CANCEL, UNSUBSCRIBE, or REVOKE to any message to
+        unsubscribe immediately. Reply <strong>HELP</strong> or INFO for
+        assistance.
+      </p>
+      <p>
+        We log consent events (timestamp, IP address, exact consent text, and
+        version) as an audit trail required by U.S. telecommunications
+        regulations (TCR / A2P 10DLC). This record is stored in our database
+        and is not shared with third parties except as needed to comply with
+        legal requests. See our full opt-in program details at{' '}
+        <Link href="/opt-in">/opt-in</Link>.
+      </p>
+
+      <h2>12. Changes to this policy</h2>
       <p>
         We may update this Privacy Policy occasionally to reflect changes in our
         practices, technology, legal obligations, or for other operational reasons. When
@@ -203,7 +237,7 @@ export function PrivacyEn() {
         through a prominent notice on the website.
       </p>
 
-      <h2>12. Contact</h2>
+      <h2>13. Contact</h2>
       <p>
         If you have questions about this policy or about how we process your data, write
         to us:

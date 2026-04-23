@@ -201,7 +201,47 @@ export function PrivacyEs() {
         para que podamos eliminarla.
       </p>
 
-      <h2>11. Cambios a esta política</h2>
+      <h2>11. Comunicaciones por SMS y WhatsApp</h2>
+      <p>
+        Si proporcionas tu número de teléfono y marcas la casilla de
+        consentimiento SMS/WhatsApp en nuestro{' '}
+        <Link href="/contact">formulario de contacto</Link>, Top Level
+        Agency LLC puede enviarte mensajes de texto y/o mensajes de WhatsApp
+        desde un número de negocio registrado (vía <strong>Twilio</strong>),
+        limitados a:
+      </p>
+      <ul>
+        <li>Seguimientos después de una demostración del Agente de Voz IA</li>
+        <li>Confirmaciones y recordatorios de llamadas de demo y diagnóstico</li>
+        <li>Enlaces a sesiones agendadas o recorridos de producto</li>
+        <li>
+          Respuestas directas a preguntas que enviaste vía el formulario de
+          contacto
+        </li>
+      </ul>
+      <p>
+        <strong>Frecuencia:</strong> hasta 10 mensajes por mes por usuario.{' '}
+        <strong>Pueden aplicar tarifas de mensajes y datos</strong>{' '}
+        dependiendo de tu operador inalámbrico. Top Level Agency no te cobra
+        por recibir mensajes.
+      </p>
+      <p>
+        <strong>Cómo cancelar:</strong> responde <strong>STOP</strong>,
+        STOPALL, END, QUIT, CANCEL, UNSUBSCRIBE o REVOKE a cualquier mensaje
+        para darte de baja inmediatamente. Responde <strong>HELP</strong> o
+        INFO para recibir asistencia.
+      </p>
+      <p>
+        Registramos los eventos de consentimiento (fecha, hora, dirección IP,
+        texto exacto del consentimiento y versión) como rastro de auditoría
+        requerido por las regulaciones de telecomunicaciones de Estados
+        Unidos (TCR / A2P 10DLC). Este registro se almacena en nuestra base
+        de datos y no se comparte con terceros salvo que sea necesario para
+        cumplir con requerimientos legales. Ver detalles completos del
+        programa en <Link href="/opt-in">/opt-in</Link>.
+      </p>
+
+      <h2>12. Cambios a esta política</h2>
       <p>
         Podemos actualizar esta Política de Privacidad ocasionalmente para reflejar
         cambios en nuestras prácticas, tecnología, obligaciones legales o por otras
@@ -211,7 +251,7 @@ export function PrivacyEs() {
         prominente en el sitio web.
       </p>
 
-      <h2>12. Contacto</h2>
+      <h2>13. Contacto</h2>
       <p>
         Si tienes preguntas sobre esta política o sobre cómo tratamos tus datos, escríbenos:
       </p>

@@ -1,26 +1,28 @@
 import { NextResponse } from 'next/server'
 import { insforge } from '@/lib/insforge/client'
-import { SERVICE_LABELS, contactSchema } from '@/shared/lib/contact-schema'
+import {
+  CONSENT_TEXT_VERSION,
+  SERVICE_LABELS,
+  contactSchema,
+} from '@/shared/lib/contact-schema'
 
 /**
  * POST /api/contact
  *
- * 1. Valida el payload con Zod
- * 2. Guarda el lead en Insforge (tabla `leads`)
- * 3. Dispara el webhook de n8n para automatizar emails / Slack / etc.
+ * 1. Valida el payload con Zod (incluye conditional SMS consent)
+ * 2. Captura IP + timestamp para auditoría TCR
+ * 3. Guarda el lead en Insforge (tabla `leads`)
+ * 4. Dispara el webhook de n8n para automatizar emails / WhatsApp / Airtable
  *
- * Si la env var `INSFORGE` o `N8N_WEBHOOK_URL` no están configuradas,
- * el handler degrada con gracia: loguea y devuelve éxito (modo dev).
+ * Si la env var `N8N_WEBHOOK_URL` no está configurada, el handler degrada
+ * con gracia: loguea warning y devuelve éxito (modo dev).
  */
 export async function POST(req: Request) {
   let body: unknown
   try {
     body = await req.json()
   } catch {
-    return NextResponse.json(
-      { error: 'JSON inválido' },
-      { status: 400 }
-    )
+    return NextResponse.json({ error: 'JSON inválido' }, { status: 400 })
   }
 
   const parsed = contactSchema.safeParse(body)
@@ -36,6 +38,16 @@ export async function POST(req: Request) {
     ? SERVICE_LABELS[parsed.data.service] ?? null
     : null
 
+  // Capture IP for TCR audit trail
+  const ip =
+    req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ||
+    req.headers.get('x-real-ip') ||
+    req.headers.get('cf-connecting-ip') ||
+    null
+
+  const now = new Date().toISOString()
+  const smsConsent = Boolean(parsed.data.smsConsent)
+
   const lead = {
     name: parsed.data.name,
     email: parsed.data.email,
@@ -45,7 +57,12 @@ export async function POST(req: Request) {
     message: parsed.data.message,
     source: 'website',
     locale: parsed.data.locale || 'en',
-    created_at: new Date().toISOString(),
+    sms_consent: smsConsent,
+    sms_consent_at: smsConsent ? now : null,
+    sms_consent_ip: smsConsent ? ip : null,
+    sms_consent_text: smsConsent ? parsed.data.consentText || null : null,
+    sms_consent_version: smsConsent ? CONSENT_TEXT_VERSION : null,
+    created_at: now,
   }
 
   // ── Save to Insforge ──
@@ -72,14 +89,16 @@ export async function POST(req: Request) {
       )
     }
   } else {
-    console.warn('[contact] Insforge no configurado — skip insert. Lead:', lead)
+    console.warn(
+      '[contact] Insforge no configurado — skip insert. Lead:',
+      lead
+    )
   }
 
-  // ── Trigger n8n webhook ──
+  // ── Trigger n8n webhook (fire-and-forget) ──
   const n8nUrl = process.env.N8N_WEBHOOK_URL
   if (n8nUrl) {
     try {
-      // Fire-and-forget: no bloqueamos la respuesta al usuario
       fetch(n8nUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

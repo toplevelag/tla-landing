@@ -320,13 +320,27 @@
       "messagePlaceholder": "Cuéntanos sobre el proceso o problema que quieres automatizar...",
       "submit": "Enviar mensaje →",
       "submitting": "Enviando…",
-      "successMessage": "✓ Mensaje enviado — Te contactamos pronto"
+      "successMessage": "✓ Mensaje enviado — Te contactamos pronto",
+      "smsConsentLabel": "Consentimiento SMS / WhatsApp",
+      "smsConsentPrefix": "Acepto recibir mensajes SMS y/o WhatsApp de",
+      "smsConsentBusiness": "Top Level Agency",
+      "smsConsentBody": "sobre mi solicitud de demostración, seguimientos, recordatorios de citas y resúmenes de interacciones con el Agente de Voz IA. Frecuencia: hasta 10 mensajes por mes por usuario. Pueden aplicar tarifas de mensajes y datos. Responde",
+      "smsConsentStop": "STOP",
+      "smsConsentToUnsubscribe": "para darte de baja o",
+      "smsConsentHelp": "HELP",
+      "smsConsentForHelp": "para ayuda.",
+      "smsConsentAgreeTo": "Al marcar, acepto la",
+      "smsConsentPrivacyLink": "Política de Privacidad",
+      "smsConsentAnd": "y los",
+      "smsConsentTermsLink": "Términos y Condiciones",
+      "smsConsentSuffix": "."
     },
     "errors": {
       "nameShort": "Nombre demasiado corto",
       "emailInvalid": "Email inválido",
       "phoneInvalid": "Teléfono inválido",
       "messageShort": "Cuéntanos un poco más (mínimo 10 caracteres)",
+      "consentRequired": "Acepta recibir mensajes SMS/WhatsApp para continuar, o quita tu número de teléfono.",
       "generic": "Error al enviar"
     },
     "serviceOptions": {
@@ -376,7 +390,50 @@
     "termsTitle": "Términos y",
     "termsTitleHighlight": "Condiciones",
     "privacyLink": "Política de Privacidad",
-    "termsLink": "Términos y Condiciones"
+    "termsLink": "Términos y Condiciones",
+    "optInLink": "Opt-In SMS"
+  },
+  "optIn": {
+    "tag": "Programa SMS / WhatsApp",
+    "heroTitlePre": "Opt-In de",
+    "heroTitleHighlight": "SMS",
+    "heroTitlePost": "& WhatsApp",
+    "heroSubtitle": "Cómo usamos SMS y WhatsApp para comunicarnos con nuestros prospectos y clientes — y cómo puedes activarlo o cancelarlo en cualquier momento.",
+    "introTitle": "En qué consiste este programa",
+    "introP1": "Cuando envías nuestro formulario de contacto en /contact y proporcionas tu número de teléfono, tienes la opción de dar consentimiento para recibir mensajes SMS y/o WhatsApp de Top Level Agency LLC. Dar consentimiento nunca es obligatorio para solicitar información — si dejas el campo de teléfono vacío o desmarcas la casilla de consentimiento, solo te contactaremos por email.",
+    "introP2": "Los mensajes se envían desde un número de negocio registrado a través de Twilio. Nunca compartimos tu número de teléfono con terceros con fines de marketing.",
+    "whatTitle": "Qué mensajes recibirás",
+    "whatItems": [
+      "Seguimientos después de una demostración del Agente de Voz IA, incluyendo transcripciones y resúmenes de leads",
+      "Confirmaciones y recordatorios de sesiones de demo y llamadas de diagnóstico",
+      "Enlaces a demos agendadas o recorridos de producto",
+      "Respuestas a preguntas específicas que nos hayas hecho vía el formulario de contacto"
+    ],
+    "whatNotTitle": "Qué NO recibirás",
+    "whatNotItems": [
+      "Campañas de marketing no relacionadas con tu consulta original",
+      "Contenido promocional de terceros",
+      "Spam automatizado o envíos masivos"
+    ],
+    "frequencyTitle": "Frecuencia de mensajes",
+    "frequencyText": "Hasta 10 mensajes por mes por usuario. Pueden aplicar tarifas de mensajes y datos.",
+    "samplesTitle": "Ejemplos de mensajes",
+    "samplesSub": "Estos son ejemplos reales de los mensajes que enviamos. El texto exacto puede variar.",
+    "sampleLabel1": "Ejemplo 1 — Seguimiento de agente de voz",
+    "sample1": "Hola [Nombre], habla Top Level Agency. Dando seguimiento a tu demo del Agente de Voz IA para tus propiedades. Puedes ver la transcripción automática de la llamada y el resumen del lead aquí: [Enlace]. Responde STOP para darte de baja.",
+    "sampleLabel2": "Ejemplo 2 — Confirmación de demo",
+    "sample2": "¡Hola! Habla Top Level Agency. Tu sesión de demo para ver nuestra automatización de Property Management con IA está confirmada para mañana a las 2:00 PM. Te enviaremos un enlace 10 min antes. Responde HELP para ayuda o STOP para cancelar.",
+    "howToOptInTitle": "Cómo dar consentimiento",
+    "howToOptIn": "Completa el formulario de contacto en /contact. Proporciona tu número de teléfono y marca la casilla de consentimiento SMS/WhatsApp antes de enviar. Tu consentimiento se registra con fecha, hora e IP para fines de auditoría.",
+    "stopTitle": "Cómo cancelar (STOP)",
+    "stopText": "En cualquier momento, responde STOP, STOPALL, END, QUIT, CANCEL, UNSUBSCRIBE o REVOKE a cualquier mensaje que recibas de nosotros. Serás removido inmediatamente de nuestra lista y recibirás un mensaje final de confirmación. Responde START o SUBSCRIBE para volver a suscribirte más tarde.",
+    "helpTitle": "Cómo pedir ayuda (HELP)",
+    "helpText": "Responde HELP o INFO a cualquier mensaje para recibir asistencia. También puedes escribirnos a hola@toplevelagency.com para cualquier pregunta sobre tu suscripción.",
+    "ratesTitle": "Tarifas de mensajes",
+    "ratesText": "Pueden aplicar tarifas de mensajes y datos dependiendo de tu operador inalámbrico. Top Level Agency no te cobra por recibir mensajes, pero tu operador puede aplicar tarifas estándar de SMS o datos. Consulta con tu operador si tienes dudas.",
+    "readyTitle": "¿Listo para empezar?",
+    "readySub": "Ve al formulario de contacto, escribe tu número de teléfono y marca la casilla de consentimiento.",
+    "readyCta": "Ir al formulario de contacto →"
   },
   "languageSwitcher": {
     "label": "Idioma",

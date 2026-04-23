@@ -27,6 +27,7 @@ export const NAV_LINKS = [
 export const LEGAL_LINKS = [
   { href: '/privacy', key: 'privacy' },
   { href: '/terms', key: 'terms' },
+  { href: '/opt-in', key: 'optIn' },
 ] as const
 
 /**
